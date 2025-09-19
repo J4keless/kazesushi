@@ -1,0 +1,50 @@
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: #363636;
+}
+
+nav {
+  margin-left: 15px;
+}
+
+a {
+  color: orangered;
+  text-decoration: none;
+  font-size: 20px;
+  margin-left: 15px;
+}
+
+th,
+tr,
+td {
+  color: aliceblue;
+}
+
+a:hover {
+  background-color: whitesmoke;
+}
+
+main {
+  margin-top: 5%;
+}
+
+p {
+  line-height: 1.5;
+}
+
+p,
+h1,
+h2,
+li {
+  color: aliceblue;
+}
+
+footer {
+  margin-top: 5%;
+  text-align: center;
+}
+
+footer a {
+  font-size: 14px;
+  color: orangered;
+}
